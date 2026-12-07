@@ -1,0 +1,6 @@
+Créer une application utilisable à par partir de ces besoins fondamentaux 
+
+Concepte de l'application:
+-Flight MVC S3(à voir)
+-Tâches par binôme
+-Template(à voir)
