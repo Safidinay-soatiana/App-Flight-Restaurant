@@ -1,0 +1,23 @@
+## Règles de travail (Git)
+
+### Branches
+- `main` : code stable et fonctionnel uniquement.
+- Une branche par fonctionnalité ou tâche : `feat/nom-tache` (ex: `feat/auth-login`, `feat/clients-crud`, `fix/route-404`).
+- Ne pas pousser directement sur `main` sans vérifier que l'application tourne.
+
+### Messages de commit
+Format : `type(portée): description claire et précise`
+- `feat(...)` : nouvelle fonctionnalité
+- `fix(...)` : correction de bug
+- `db(...)` : schéma SQL, seed, base SQLite
+- `ui(...)` : maquettes, CSS, vues
+- `docs(...)` : README, note de recherche, suivi `.md`
+- `chore(...)` : configuration, `.gitignore`, outils
+
+- git add .gitignore
+- git commit -m "chore(git): add .gitignore excluding vendor and local files"
+
+- git add README.md README.pdf Todo.txt
+- git commit -m "docs(project): add README and update Todo notes"
+
+- git push origin main
