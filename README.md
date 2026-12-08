@@ -21,3 +21,7 @@ Format : `type(portée): description claire et précise`
 - git commit -m "docs(project): add README and update Todo notes"
 
 - git push origin main
+
+- git add Todo.txt
+- git commit -m "docs(todo): update step progress notes in Todo.txt"
+- git push
