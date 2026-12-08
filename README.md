@@ -18,10 +18,14 @@ Format : `type(portée): description claire et précise`
 - git commit -m "chore(git): add .gitignore excluding vendor and local files"
 
 - git add README.md README.pdf Todo.txt
-- git commit -m "docs(project): add README and update Todo notes"
-
-- git push origin main
+- git add README.md
+- git commit -m "docs(project): update"
 
 - git add Todo.txt
 - git commit -m "docs(todo): update step progress notes in Todo.txt"
-- git push
+
+
+- git add composer.json composer.lock public/index.php
+- git commit -m "feat(core): install FlightPHP and add initial hello route"
+
+- git push origin main
