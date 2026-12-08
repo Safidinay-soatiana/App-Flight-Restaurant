@@ -5,3 +5,16 @@ Concepte de l'application:
 -Tâches par binôme
 -Template(à voir)
 https://github.com/Safidinay-soatiana
+
+-------------------------------------------------
+Finaliser le fichier .md 1: wip
+    -etape1: ok
+    -etape2: wip
+    -etape3: wip
+    -etape4
+    -etape5
+    -etape6
+    -etape7
+    -etape8
+    -etape9
+    
