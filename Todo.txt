@@ -10,11 +10,10 @@ https://github.com/Safidinay-soatiana
 Finaliser le fichier .md 1: wip
     -etape1: ok
     -etape2: wip
-    -etape3: wip
-    -etape4
-    -etape5
-    -etape6
+    -etape3: ok
+    -etape4: ok
+    -etape5: ok
+    -etape6: wip
     -etape7
     -etape8
     -etape9
-    
