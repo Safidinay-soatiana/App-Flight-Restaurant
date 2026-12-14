@@ -24,8 +24,13 @@ Format : `type(portée): description claire et précise`
 - git add Todo.txt
 - git commit -m "docs(todo): update step progress notes in Todo.txt"
 
-
 - git add composer.json composer.lock public/index.php
 - git commit -m "feat(core): install FlightPHP and add initial hello route"
+
+- sqlite3 database/lacuillere.sqlite ".read database/schema.sql"
+- sqlite3 database/lacuillere.sqlite ".read database/seed.sql"
+
+- git add docs/schema.md database/schema.sql database/seed.sql public/index.php
+- git commit -m "db(schema): add SQLite schema, seed data and PDO connection"
 
 - git push origin main
