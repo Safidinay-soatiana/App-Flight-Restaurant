@@ -1,7 +1,11 @@
 <?php
+<<<<<<< HEAD
 
 declare(strict_types=1);
 
+=======
+declare(strict_types=1);
+>>>>>>> f07a092 (fix port and example bdd)
 $e = static fn(mixed $v): string => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
 ?>
 <!DOCTYPE html>

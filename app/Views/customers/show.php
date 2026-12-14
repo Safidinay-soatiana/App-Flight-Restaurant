@@ -6,7 +6,10 @@ declare(strict_types=1);
 $customer = $customer ?? ['id' => 0, 'name' => '', 'phone' => null, 'email' => null, 'created_at' => ''];
 
 $e = static fn(mixed $v): string => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
+<<<<<<< HEAD
 $id = $e($customer['id'] ?? '');
+=======
+>>>>>>> f07a092 (fix port and example bdd)
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -27,11 +30,19 @@ $id = $e($customer['id'] ?? '');
     </ul>
 
     <p>
+<<<<<<< HEAD
         <a href="/customers/<?= $id ?>/edit">Modifier</a>
         <a href="/customers">Retour à la liste</a>
     </p>
 
     <form action="/customers/<?= $id ?>/delete" method="post"
+=======
+        <a href="/customers/<?= $e($customer['id'] ?? '') ?>/edit">Modifier</a>
+        <a href="/customers">Retour à la liste</a>
+    </p>
+
+    <form action="/customers/<?= $e($customer['id'] ?? '') ?>/delete" method="post"
+>>>>>>> f07a092 (fix port and example bdd)
           onsubmit="return confirm('Confirmer la suppression de ce client ?');">
         <button type="submit">Supprimer ce client</button>
     </form>

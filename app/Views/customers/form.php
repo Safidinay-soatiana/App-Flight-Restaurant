@@ -11,8 +11,13 @@ $errors = $errors ?? [];
 
 $e = static fn(mixed $v): string => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
 $isEdit = ($mode === 'edit');
+<<<<<<< HEAD
 $id = $e($customer['id'] ?? '');
 $action = $isEdit ? '/customers/' . $id . '/edit' : '/customers';
+=======
+$isCreate = ($mode === 'create');
+$action = $isEdit ? '/customers/' . $e($customer['id'] ?? '') . '/edit' : '/customers';
+>>>>>>> f07a092 (fix port and example bdd)
 ?>
 <!DOCTYPE html>
 <html lang="fr">

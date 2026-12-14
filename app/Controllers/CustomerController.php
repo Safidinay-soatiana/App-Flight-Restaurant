@@ -20,7 +20,7 @@ class CustomerController
         $flash = $_SESSION['flash'] ?? null;
         unset($_SESSION['flash']);
 
-        $this->render('Views/customers/index', [
+        $this->render('customers/index', [
             'customers'  => $customers,
             'page'       => $page,
             'totalPages' => $totalPages,
@@ -43,12 +43,12 @@ class CustomerController
             return;
         }
 
-        $this->render('Views/customers/show', ['customer' => $customer]);
+        $this->render('customers/show', ['customer' => $customer]);
     }
 
     public function createForm(): void
     {
-        $this->render('Views/customers/form', [
+        $this->render('customers/form', [
             'mode'     => 'create',
             'customer' => ['id' => null, 'name' => '', 'phone' => '', 'email' => ''],
             'errors'   => [],
@@ -62,7 +62,7 @@ class CustomerController
 
         if (!empty($errors)) {
             Flight::response()->status(422);
-            $this->render('Views/customers/form', [
+            $this->render('customers/form', [
                 'mode'     => 'create',
                 'customer' => array_merge(['id' => null], $input),
                 'errors'   => $errors,
@@ -78,7 +78,7 @@ class CustomerController
             error_log('[La Cuillère][Customer create] ' . $e->getMessage());
             $errors['general'] = 'Impossible d\'enregistrer ce client (vérifiez qu\'il n\'existe pas déjà).';
             Flight::response()->status(400);
-            $this->render('Views/customers/form', [
+            $this->render('customers/form', [
                 'mode'     => 'create',
                 'customer' => array_merge(['id' => null], $input),
                 'errors'   => $errors,
@@ -100,7 +100,7 @@ class CustomerController
             return;
         }
 
-        $this->render('Views/customers/form', [
+        $this->render('customers/form', [
             'mode'     => 'edit',
             'customer' => $customer,
             'errors'   => [],
@@ -120,7 +120,7 @@ class CustomerController
 
         if (!empty($errors)) {
             Flight::response()->status(422);
-            $this->render('Views/customers/form', [
+            $this->render('customers/form', [
                 'mode'     => 'edit',
                 'customer' => array_merge(['id' => $customerId], $input),
                 'errors'   => $errors,
@@ -136,7 +136,7 @@ class CustomerController
             error_log('[La Cuillère][Customer update] ' . $e->getMessage());
             $errors['general'] = 'La mise à jour a échoué. Veuillez réessayer.';
             Flight::response()->status(400);
-            $this->render('Views/customers/form', [
+            $this->render('customers/form', [
                 'mode'     => 'edit',
                 'customer' => array_merge(['id' => $customerId], $input),
                 'errors'   => $errors,
@@ -205,13 +205,13 @@ class CustomerController
     private function notFound(string $message): void
     {
         Flight::response()->status(404);
-        $this->render('Views/customers/404', ['message' => $message]);
+        $this->render('customers/404', ['message' => $message]);
     }
 
     private function render(string $view, array $data = []): void
     {
         extract($data, EXTR_SKIP);
-        $file = __DIR__ . '/../' . $view . '.php';
+        $file = __DIR__ . '/../Views/' . $view . '.php';
         if (!is_file($file)) {
             throw new RuntimeException('Vue introuvable.');
         }

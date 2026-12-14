@@ -51,15 +51,24 @@ $e = static fn(mixed $v): string => htmlspecialchars((string) $v, ENT_QUOTES, 'U
             </thead>
             <tbody>
                 <?php foreach ($customers as $c): ?>
+<<<<<<< HEAD
                     <?php $id = $e($c['id'] ?? ''); ?>
+=======
+>>>>>>> f07a092 (fix port and example bdd)
                     <tr>
                         <td><?= $e($c['name'] ?? '') ?></td>
                         <td><?= $e($c['phone'] ?? '—') ?></td>
                         <td><?= $e($c['email'] ?? '—') ?></td>
                         <td>
+<<<<<<< HEAD
                             <a href="/customers/<?= $id ?>">Détail</a> |
                             <a href="/customers/<?= $id ?>/edit">Modifier</a> |
                             <form action="/customers/<?= $id ?>/delete" method="post" style="display:inline;"
+=======
+                            <a href="/customers/<?= $e($c['id'] ?? '') ?>">Détail</a> |
+                            <a href="/customers/<?= $e($c['id'] ?? '') ?>/edit">Modifier</a> |
+                            <form action="/customers/<?= $e($c['id'] ?? '') ?>/delete" method="post" style="display:inline;"
+>>>>>>> f07a092 (fix port and example bdd)
                                   onsubmit="return confirm('Confirmer la suppression de ce client ?');">
                                 <button type="submit">Supprimer</button>
                             </form>
