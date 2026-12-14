@@ -3,10 +3,10 @@
 Depuis la racine du projet, démarrez le serveur PHP avec :
 
 ```sh
-php -S 127.0.0.1:8000 -t public public/router.php
+php -S localhost:8000 -t public 
 ```
 
-Ouvrez ensuite <(http://localhost:8000)>. Le routeur PHP transmet les URL de l'application à FlightPHP.
+Ouvrez ensuite <http://localhost:8000>. Le routeur PHP transmet les URL de l'application à FlightPHP.
 Dans VS Code, vous pouvez également lancer la tâche « Démarrer le serveur PHP (port 8000) ».
 
 ## Étape 7 — Inscription et authentification
