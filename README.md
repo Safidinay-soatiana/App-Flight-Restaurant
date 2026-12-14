@@ -11,7 +11,7 @@ Dans VS Code, vous pouvez également lancer la tâche « Démarrer le serveur PH
 
 ## Étape 7 — Inscription et authentification
 
-1. Ouvrez <http://127.0.0.1:8000/register> et créez un compte.
+1. Ouvrez <http://localhost:8000/register> et créez un compte.
 2. L'application enregistre l'e-mail et un hachage du mot de passe dans `users`, puis ouvre une session.
 3. La gestion des clients et `/test-db` demandent une session valide.
 4. Utilisez le bouton « Se déconnecter » pour fermer la session. La connexion est disponible sur `/login`.
