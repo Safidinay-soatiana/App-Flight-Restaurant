@@ -14,6 +14,6 @@ Finaliser le fichier .md 1: wip
     -etape4: ok
     -etape5: ok
     -etape6: ok
-    -etape7: wip
+    -etape7: ok
     -etape8
     -etape9

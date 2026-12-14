@@ -1,6 +1,6 @@
 PRAGMA foreign_keys = ON;
 
--- Mot de passe pour tous les comptes de démo : password123
+-- Mot de passe pour tous les comptes de démo : password
 INSERT INTO users (name, email, password_hash, role) VALUES
 ('Admin La Cuillère', 'admin@lacuillere.mg', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin'),
 ('Gestionnaire Solo', 'gestion@lacuillere.mg', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'gestionnaire'),
